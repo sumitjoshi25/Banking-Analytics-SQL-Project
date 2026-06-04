@@ -101,7 +101,7 @@ The dataset contains banking transaction records with details such as:
 
 The complete SQL script is available here:
 
-`banking_analytics_sql_project.sql`
+[banking_analytics_sql_project.sql](./banking_analytics_sql_project.sql)
 
 ## Author
 
